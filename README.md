@@ -1,4 +1,5 @@
 # first-demo
 This is my first Git Repository.
-Author - Tarun Mehar (Student
-)
+<br>
+Author - Tarun Mehar
+PURSING  MECHANICAL ENGINEERING AT MAULANA AZAD NATIONAL INSTITUTE OF TECHNOLOGY
